@@ -15,7 +15,8 @@ No build step: `index.html` is the page; the brand files sit beside it.
 - Text and layout: `index.html`
 - Contact address: search for `hello@nexusticketing.online` (the mailbox, the mailto links and the enquiry form's error message)
 - Enquiry pop-up: the `<dialog id="enquiry">` in `index.html`. Web3Forms (free, 250 a month) emails each submission to the recipient set under the form's Email Configuration on web3forms.com (not via the hello@ forward, which lost form mail). The access key is in a hidden field; a new key from web3forms.com replaces it.
-- Search and sharing details: the `<meta>` tags at the top of `index.html`
+- Search and sharing details: the `<meta>` tags and the JSON-LD block at the top of `index.html`. The canonical address, `og:url`, JSON-LD, `sitemap.xml` and `robots.txt` must all use the same host.
+- Change history, with causes and fixes: `CHANGELOG.md`
 
 ## Rules for this site
 
